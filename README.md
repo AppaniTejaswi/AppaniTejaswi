@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Data Analytics, SQL, Power BI, and Python projects.<br><br>👯 I’m looking to collaborate on Data Analytics, Business Intelligence, and Data Science projects.<br><br>🟡 I’m looking for help with Data Engineering, Machine Learning, and advanced SQL.<br><br>🌱 I’m currently learning Advanced SQL, Power BI, Pandas, NumPy, and Data Visualization.<br><br>💬 Ask me about Python, SQL, Power BI, Tableau, Data Analytics, and Dashboard Development.<br><br>⚡ Fun fact: I'm a B.Tech student at NIT Rourkela who enjoys turning raw data into meaningful insights.🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on Data Analytics, SQL, Power BI, and Python projects.<br><br>👯 I’m looking to collaborate on Data Analytics, Business Intelligence, and Data Science projects.<br><br>🟡 I’m looking for help with Data Engineering, Machine Learning, and advanced SQL.<br><br>🌱 I’m currently learning Advanced SQL, Power BI, Pandas, NumPy, and Data Visualization.<br><br>💬 Ask me about Python, SQL, Power BI, Tableau, Data Analytics, and Dashboard Development.<br><br>⚡ Fun fact: I'm a B.Tech student at NIT Rourkela who enjoys turning raw data into meaningful insights.
 
 
 ## 🌐 Socials:
